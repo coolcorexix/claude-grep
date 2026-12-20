@@ -185,4 +185,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-More tools by the same author: [nemothecollector.dev/products](https://nemothecollector.dev/products)
+More tools by the same author: [nemothecollector.vercel.app/products](https://nemothecollector.vercel.app/products)
